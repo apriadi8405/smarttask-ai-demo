@@ -1,0 +1,8 @@
+streamlit>=1.51,<2
+streamlit-calendar>=1.5,<2
+google-genai>=1.50,<4
+icalendar>=6,<8
+recurring-ical-events>=3,<5
+python-dotenv>=1,<2
+pytest>=8,<10
+tzdata>=2025.2
